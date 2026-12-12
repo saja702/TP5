@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruits=["mangue","raisin","figue","kiwi"];
+        for(let i=0;i<fruits.length;i++)
+        {
+            document.write(fruits[i]+"<br/>");
+        }
+        let demande_client=prompt("quelle fruit voulez vous aheter");
+        c=0
+        do
+        {
+            c++
+        }while((demande_client!=fruits[c])&&(c<fruits.length))
+        if(demande_client!=fruits[c]){
+            document.write("<br>indesponible<br>")
+        }
+        else{
+            fruits[c]='';
+            alert("ok");
+         document.write("<br>deuxieme affichage<br>")
+         for(var i=0;i<fruits.length;i++)
+            document.write(fruits[i]+"<br>")
+         
+        }
+    </script>
+</body>
+</html>

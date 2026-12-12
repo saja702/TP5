@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let d=new Date()
+        let jj=d.getDate()
+        let mm=d.getMonth()
+        yy=d.getFullYear()
+        let t1=["dimanche", "lundi" ,"mardi","mercredi","jeudi","vendredi","samedi"]
+        let t2=["janvier","fivrier","mars","avril","mai","juin","juillet","aout","septembre","octobre","nouvembre","dicembre"]
+        let dd=d.getDay()
+        let jour=t1[dd]
+        let moin=t2[mm]
+        document.write(jour+" "+jj+" "+moin+" "+yy+"<br>")
+    </script>
+</body>
+</html>

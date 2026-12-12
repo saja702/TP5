@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let age=prompt("entrer la date de votre naissance jj/mm/aaaa")
+        let mois=parseInt(age.substr(3,2))
+        let annee=parseInt(age.substr(6,4))
+        let d=new Date()
+        let yy=d.getFullYear()
+        let mm=d.getMonth()+1
+        alert(annee)
+        if(mm<mois){
+            yy=(yy-annee)-1
+            m=(12-mois)+mm
+        }
+        else{
+            yy=yy-annee
+            m=mm-mois
+        }
+        alert("votre age est :"+yy+"ans et"+m+"mois")
+    </script>
+</body>
+</html>

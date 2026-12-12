@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>  
+    let v1= Math.floor((Math.random()*10));
+    alert(v1);
+    nb=1;
+    do{
+        var v2 =Number(prompt("Essai: "+nb+" donner un nombre entre 1 &10"));
+        if(v1===v2)
+        alert("gagnat!!");
+        else if (v1<v2)
+        alert("votre choix est plus grand!");
+        else
+        alert("votre choix est plus inférieur!");
+    nb++;
+    }while(nb<=6 && v1!=v2);
+    </script>
+    
+</body>
+</html>

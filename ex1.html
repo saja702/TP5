@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a =Number (prompt("donner a :"));
+        let b =Number (prompt("donner b :"));
+        let c =Number (prompt("donner c :"));
+        Delta= Math.pow(b,2)-4*a*c;
+        if (Delta===0)
+            alert("lasolution X0="+ -b/(2*a));
+        else if (Delta>0)
+            alert ("la solution X1=" +(-b+Math.sqrt(Delta))/2*a +"la solution X2="+(-b-Math.sqrt(Delta))/2*a);
+        else
+            alert("l'équation ne possède pas la solution");
+
+    </script>
+</body>
+</html>
